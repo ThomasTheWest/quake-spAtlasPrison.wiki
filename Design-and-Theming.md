@@ -4,7 +4,9 @@ I decided to make a prison theme as I felt there was a large variety of areas yo
 A singleplayer experience like this could include more locations such as canteens, cell blocks, prison chapels, and offices for a warden. The zombie outbreak also opened up potential for other locations in the levels, such as labs and other testing areas. All in all, there's no shortage of variety for level set dressing.
 
 While Prison Break only had one section of prison, covered in old bricks, a larger single-player experience can string together older and newer prison sections to give visual variety, and tell a story of a prison built over many years. One major inspiration was _Half-Life 2_'s Nova Prospekt. Nova Prospekt is an old Soviet-era prison since taken over by an alien empire. The level uses light and textures to really sell the location, and the player feels like they're going through a dilapidated location and gives a great sense of place.
- _Red Faction_ was another inspiration, having a lot of sci-fi elements but still retaining a somewhat grounded setting in its design of some levels, notably the miner barracks. Grimy surfaces and cramped bunks give the impression of a bad place to live. In the screenshot below, the use of chain-link fencing instead of traditional bars adds to how the environment shows the dehumanisation of the resident miners.
+
+_Red Faction_ was another inspiration, having a lot of sci-fi elements but still retaining a somewhat grounded setting in the design of some levels, notably the miner barracks. Grimy surfaces and cramped bunks give the impression of it being a bad place to live. In the screenshot below, the use of chain-link fencing to imprison the miner adds to how the environment shows the dehumanisation of them.  
+Even without knowing anything about the game's plot, you know just from the environment the status of the miners in this world.
 
 ![Untitled](https://github.com/user-attachments/assets/b4d818f7-ce03-4b56-bd42-7e8ba14b5d4c)
 
