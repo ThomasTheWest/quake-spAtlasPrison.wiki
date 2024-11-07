@@ -20,5 +20,5 @@ In my original planning for Prison Break, I also wanted to create some from-scra
 
 ![Prison](https://github.com/user-attachments/assets/618771e9-86f9-4069-81ff-f1c93776d84d)
 
-I ended up settling for a different vibe with some brick textures instead, but with the wide variety of locations I could make in a singleplayer experience, I might make one of the cell blocks like this. 
+I ended up settling for a different vibe with some brick textures instead, but with the wide variety of locations I could make in a singleplayer experience, I might make one of the cell blocks like this using from-scratch textures. 
 
