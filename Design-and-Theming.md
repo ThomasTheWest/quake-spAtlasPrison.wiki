@@ -17,6 +17,7 @@ Other inspirations for decor and theming included a .wad based on Doom 3 texture
 ![](https://www.quaddicted.com/files/wads/doom3_tex.zip_doom3_lab.wad.jpg)
 
 In my original planning for Prison Break, I also wanted to create some from-scratch textures to match the painted look of a prison block in this reference.
+
 ![Prison](https://github.com/user-attachments/assets/618771e9-86f9-4069-81ff-f1c93776d84d)
 
 I ended up settling for a different vibe with some brick textures instead, but with the wide variety of locations I could make in a singleplayer experience, I might make one of the cell blocks like this. 
