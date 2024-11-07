@@ -1,5 +1,5 @@
 # Theming
-I decided to make a prison theme as I felt there was a large variety of areas you can create within that setting. ([Prison Break](https://github.com/ThomasTheWest/quake-dmPrisonBreak/wiki)) was a deathmatch map I made before, and I felt there was a lot more I could do with the theme that I couldn't put in a single map before. 
+I decided to make a prison theme as I felt there was a large variety of areas you can create within that setting. [Prison Break](https://github.com/ThomasTheWest/quake-dmPrisonBreak/wiki) was a deathmatch map I made before, and I felt there was a lot more I could do with the theme that I couldn't put in a single map before. 
 
 A singleplayer experience like this could include more locations such as canteens, cell blocks, prison chapels, and offices for a warden. The zombie outbreak also opened up potential for other locations in the levels, such as labs and other testing areas. All in all, there's no shortage of variety for level set dressing.
 
