@@ -12,3 +12,9 @@ As for gameplay reasons for the theming, I wanted the player to feel helpless. W
 
 The setting of a prison also offers a lot of opportunities for difficult fights; areas between cell blocks make for convenient choke points, or open areas like canteens and prison yards can be used for more elaborate combat encounters.
 
+Other inspirations for decor and theming included a .wad based on Doom 3 textures from [Quaddicted](https://www.quaddicted.com/files/wads/). 
+![](https://www.quaddicted.com/files/wads/doom3_tex.zip_doom3_washroom.wad.jpg)
+![](https://www.quaddicted.com/files/wads/doom3_tex.zip_doom3_lab.wad.jpg)
+
+
+
