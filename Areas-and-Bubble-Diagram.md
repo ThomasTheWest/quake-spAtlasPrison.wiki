@@ -2,7 +2,7 @@
 
 
 # Prison
-The first two thirds of Atlas Prison take place in the main prison complex. This includes several areas 
+The first two thirds of Atlas Prison take place in the main prison complex. Combat encounters here are mostly split between strafing Zombies and more advanced encounters with Grunts and Enforcers.
 
 ## Cell Block B
 This is the starting area for the player. Starting with only an axe and a shotgun, there are some Zombies in the cells and Grunts towards the end of the level. Most of the chaos in this part of the prison has already occurred, with the player learning about prison layouts and getting to grips with how prison architecture works, using the catwalks to get into the guard office and open the gate into the next area.
