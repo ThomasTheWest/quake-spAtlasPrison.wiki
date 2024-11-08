@@ -15,7 +15,6 @@ Players can look out of the windows in the rec area into the courtyard, but the 
 
 ## Chapel
 The prison chapel is a short combat encounter. After passing through the empty nave towards the sacristy at the end of the chapel, the player will find a Pentagram of Protection and a rocket launcher, beginning an encounter with an Enforcer who destroys the windows and opens a way forward into the courtyard. From here, the player can pick up a rocket launcher and move into the courtyard with more Enforcers and Grunts.  
-As the player fights across the map, they begin to see more 
 
 ## Cell Block A
 After fighting through the courtyard, the player finds themselves in the older part of the prison, Cell Block A. As they enter, the lights in the block flicker to life and wake up the zombies in the cells. From here, players can find a grenade launcher by going up the catwalks, and fight off the zombie hoard from up top, using the lessons learned in the canteen to avoid taking too much damage. 
@@ -25,7 +24,7 @@ From here, the player can then take an elevator down to the laboratory.
 
 
 # Laboratory
-After fighting through Cell Block A, the player finds a research centre under the prison. Here, the threats are more advanced, with enemies like the Ogre and Fiend becoming more prevalent. 
+After fighting through Cell Block A, the player finds a research centre under the prison. Here, the threats are more advanced, with more enemies like the Ogre and Fiend becoming more prevalent. 
 
 ## Research Area
 The main research area is full of Grunts, Enforcers and Rottweilers fighting against some Ogres and Zombies. The player can choose to fight the enemies, or skip the encounter and go to either Sub-Lab 1 or 2. 
