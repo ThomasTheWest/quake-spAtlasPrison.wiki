@@ -20,7 +20,9 @@ Below is a full view of my custom .wad and textures.
 
 # Lighting
 Similar to what I did for dmPrisonBreak, I used fluorescent lights as the main source of light in the map. The buzzing of the light objects in the level contributed to the oppressive, artificial atmosphere in the prison, though I used plenty of flickering lights to draw attention to certain places of interest in the cells. Exit signs with emissive textures also helped signpost players towards their next goal.
-The main example of this is in the starting sequence of the first level as the player tries to find a way out of the prison block. Turning into a wing, they find a broken catwalk illuminated with a hanging flickering light. Once they go up the broken catwalk, they can turn around and find the next jump across illuminated by the same light.  
+The main example of this is in the starting sequence of the first level as the player tries to find a way out of the prison block. Turning into a side wing, they find a broken catwalk illuminated with a hanging flickering light. Once they go up the broken catwalk, they can turn around and find the next jump across illuminated by the same light.  
 ![lighting0](https://github.com/user-attachments/assets/5d767c92-0af6-48c3-b9ba-9886ee8f864e)
 
 Flood lights mark the arrival of Enforcers. Once the lockdown is lifted in the cell block, the once dark block centre is now filled with white light, helping the player make their way out for a new fight.
+
+It was difficult trying to balance so many lights and still give a dilapidated atmosphere to the level. Some places, like the side wing work very well, but I found it slightly difficult how to balance elements of the main prison wing. 
