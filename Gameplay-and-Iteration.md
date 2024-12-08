@@ -18,3 +18,8 @@ As part of increasing the density of content in the starting room, I made sure c
 
 My thoughts are expanded on further in this video commentary of the first level:
 [![_thumbnail](https://github.com/user-attachments/assets/e741abc2-4fff-4b85-a203-a128af170a72)](https://www.youtube.com/watch?v=xa0LPHskKPw)
+
+As I fleshed out the geometry of my stage, I needed to make sure the fence textures on catwalk floors and railings rendered correctly, marking them as `func_detail_illusionary` and adding a `clip` brush to them for collision. This made fights on the catwalks more interesting, with hitscan weapons able to pass through and hit targets on the other side of them, but still blocking movement and projectiles. 
+
+Other geometry included doors, as I needed a standard size figured out for a new texture as I was still using a placeholder texture for them. In the end, I settled on two sizes of door, a 64x96 side-opening door and a 96x96 vertically-opening shutter. This standard was replicated throughout the map.  
+Other details included making sure each cell had a light strip, even if it didn't have a light object. Consoles were added to security stations, and various pipes and junction boxes added as decoration, adding a sense of functionality to the location. Textured crates and shields were also added to provide some flavour to the cover available to players. I also created a broken prison bars prefab, allowing Zombies to chuck projectiles at the player but prevent them from to chasing them.
