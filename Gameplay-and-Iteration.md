@@ -1,8 +1,7 @@
 My main goal for the first level of Atlas Prison was to create content-dense environments and use enemy ambushes to keep players alert and on the move.
 The entire first area uses Zombie enemies to keep the player moving, chucking projectiles Zombies also can't be killed with the starting shotgun, meaning players can't treat this as a combat encounter. 
 
-The first area also uses clear signposting to show the player their goals eg. illuminated exit signs usually point to the way out of an area.
-
+# v0.2
 During my development process I found myself dealing with the limits of _Quake_'s engine, but also finding out how to better adjust my design process to fit it. I found it good to use the 'Ambush' flag on enemies, meaning they won't engage the player unless they are personally provoked. I could stagger combat encounters to create more consistent friction as the player moved through the level, instead of a single large encounter that would remove all challenge further down the line.
 
 ![Screenshot 2024-12-07 155817](https://github.com/user-attachments/assets/16786272-1c02-41c3-8e5a-ce976582be57)
@@ -19,7 +18,8 @@ As part of increasing the density of content in the starting room, I made sure c
 My thoughts are expanded on further in this video commentary of the first level:
 [![_thumbnail](https://github.com/user-attachments/assets/e741abc2-4fff-4b85-a203-a128af170a72)](https://www.youtube.com/watch?v=xa0LPHskKPw)
 
+# v0.3
 As I fleshed out the geometry of my stage, I needed to make sure the fence textures on catwalk floors and railings rendered correctly, marking them as `func_detail_illusionary` and adding a `clip` brush to them for collision. This made fights on the catwalks more interesting, with hitscan weapons able to pass through and hit targets on the other side of them, but still blocking movement and projectiles. 
 
-Other geometry included doors, as I needed a standard size figured out for a new texture as I was still using a placeholder texture for them. In the end, I settled on two sizes of door, a 64x96 side-opening door and a 96x96 vertically-opening shutter. This standard was replicated throughout the map.  
+Other geometry updated included doors, as I needed a standard size figured out for a new texture as I was still using a placeholder texture for them. In the end, I settled on two sizes of door, a 64x96 side-opening door and a 96x96 vertically-opening shutter. This standard was replicated throughout the map.  
 Other details included making sure each cell had a light strip, even if it didn't have a light object. Consoles were added to security stations, and various pipes and junction boxes added as decoration, adding a sense of functionality to the location. Textured crates and shields were also added to provide some flavour to the cover available to players. I also created a broken prison bars prefab, allowing Zombies to chuck projectiles at the player but prevent them from to chasing them.
