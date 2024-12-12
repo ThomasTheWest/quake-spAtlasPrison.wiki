@@ -14,8 +14,8 @@ The catwalk textures turned out to be quite versatile, and I was able to reusue 
 ![l1_atlas_2024-12-07_17-29-53](https://github.com/user-attachments/assets/489af953-0b14-435e-8949-662ca187b847)
 ![l1_atlas_2024-12-07_17-29-29](https://github.com/user-attachments/assets/c8afc979-d855-4a4d-bd44-b2008048fac7)
 
-Below is a full view of my custom .wad and textures.  
-![Screenshot 2024-12-07 173931](https://github.com/user-attachments/assets/7f70e92d-ac50-4738-b46d-338f06858f19)
+Below is a full view of all of my textures in my custom .wad.  
+![wadPreview](https://github.com/user-attachments/assets/01c0f0a0-deff-41fe-b970-ce517a8df8dd)
 
 
 # Lighting
